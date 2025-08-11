@@ -1,0 +1,1 @@
+A Streamlit application for creating downloadable quick-revision cheatsheet pdfs for any commonly used library like Numpy/Pandas in python with few color and template options and uploading them to google drive.
